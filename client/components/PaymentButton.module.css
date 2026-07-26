@@ -1,0 +1,35 @@
+.wrap { display: flex; flex-direction: column; gap: 10px; }
+
+.error {
+  background: rgba(255,101,132,0.1);
+  border: 1px solid rgba(255,101,132,0.3);
+  border-radius: 8px; padding: 10px 14px;
+  font-size: 13px; color: #ff6584;
+}
+
+.payBtn {
+  width: 100%; padding: 14px;
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+  border: none; border-radius: 12px; color: #0a0a0f;
+  font-family: 'Syne', sans-serif; font-size: 15px; font-weight: 700;
+  cursor: pointer; transition: opacity 0.2s, transform 0.1s;
+  display: flex; align-items: center; justify-content: center;
+  gap: 8px; min-height: 50px;
+}
+.payBtn:hover:not(:disabled) { opacity: 0.9; transform: translateY(-1px); }
+.payBtn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.spinner {
+  width: 16px; height: 16px;
+  border: 2px solid rgba(0,0,0,0.2);
+  border-top-color: #0a0a0f;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  display: inline-block;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.secureNote {
+  display: flex; align-items: center; justify-content: center;
+  gap: 5px; font-size: 12px; color: #5a5a78;
+}
